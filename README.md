@@ -19,6 +19,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 ## Tutorials
 
 - [Automatically start tmux on SSH](http://marklodato.github.io/2013/10/31/autostart-tmux-on-ssh.html)
+- [terminal.ninja tmux tutorial](https://terminal.ninja/guides/getting-started-with-tmux/) - Sessions, windows and panes, the prefix key, and a starter config
 - [Tmux crash course](https://thoughtbot.com/blog/a-tmux-crash-course)
 - [Tmux and Vim together](https://smartbear.com/blog/tmux-and-vim/)
 
