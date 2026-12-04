@@ -97,6 +97,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 
 Tools and plugins for running, monitoring, and managing AI coding agents in tmux.
 
+- [49 Agents IDE](https://github.com/49-Agents/49-IDE) Self-hosted 2D canvas IDE that runs Claude Code and other coding-agent CLIs in real tmux sessions side by side across projects and machines, with pane indicators for working and waiting agents
 - [ccb](https://github.com/SeemSeam/claude_codex_bridge) A CLI tool to orchestrate multiple LLMs (Claude, Gemini, etc.) in tmux panes with cross-agent interaction
 - [forestui](https://github.com/flipbit03/forestui) A Rust TUI for managing Git worktrees in tmux, with Claude Code session tracking and GitHub issue integration
 - [lazyclaude](https://github.com/any-context/lazyclaude) A lazygit-inspired TUI for managing multiple Claude Code sessions with live previews, activity tracking, and permission prompts in a tmux popup
