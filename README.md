@@ -51,6 +51,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 - [laio](https://laio.sh) A simple, flexbox-inspired, layout & session manager for tmux written in Rust.
 - [tuimux](https://github.com/AlextheYounga/tuimux) A fast Rust TUI for everything tmux, with full CRUD support.
 - [libtmux](https://github.com/tmux-python/libtmux) Python API for tmux
+- [moshterm](https://moshterm.com/tmux-on-phone) Free Mosh, SSH and Eternal Terminal app for iPhone, iPad and Android that lists a host's tmux sessions and lets you pick one
 - [moxide](https://github.com/dlurak/moxide) A tmux session manager with a modular config
 - [muxly](https://muxly.sh/) Native tmux client for iPhone and iPad, built around tmux control mode for native window tabs, pane navigation, smooth scrolling, and more
 - [mynav](https://github.com/GianlucaP106/mynav) Workspace and session management TUI built on tmux
