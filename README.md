@@ -28,6 +28,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 - [tmuxcheatsheet.com](https://tmuxcheatsheet.com/)
 - [TmuxAI Cheat Sheet](https://tmuxai.dev/tmux-cheat-sheet/)
 - [tmuxcheatsheet.org](https://tmuxcheatsheet.org/) - Interactive, searchable cheat sheet with copy-to-clipboard commands and a customizable prefix key
+- [tmux-cheatsheet](https://github.com/Ezra-Zhao/tmux-cheatsheet) - One-page tmux cheatsheet covering sessions, windows, panes, copy mode and config, with readmes in Chinese, Spanish and Portuguese.
 
 ## Configuration
 
