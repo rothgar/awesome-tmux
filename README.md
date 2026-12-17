@@ -84,6 +84,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 - [tmux-underkeys](https://github.com/maxonvim/tmux-underkeys) Jump to tmux sessions by pressing the underlined letter in their name.
 - [tmux-up](https://github.com/jamesottaway/tmux-up) Bootstrap new `tmux` sessions without complex tools, DSLs, or dependencies
 - [tmuxake](https://github.com/nkh/tmuxake) A side-pane manager for tmux
+- [Tmuxer](https://github.com/ParthJadhav/Tmuxer) A macOS launcher for finding tmux sessions and attaching in your preferred terminal
 - [tmuxifier](https://github.com/jimeh/tmuxifier) Tmuxify your Tmux. Powerful session, window & pane management for Tmux.
 - [tmuxinator](https://github.com/tmuxinator/tmuxinator) Manage complex tmux sessions easily
 - [tmuxp](https://github.com/tmux-python/tmuxp) :computer: tmux session manager and python library
