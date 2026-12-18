@@ -56,6 +56,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 - [mynav](https://github.com/GianlucaP106/mynav) Workspace and session management TUI built on tmux
 - [pmux](https://pmux.io) Drop-in tmux wrapper that lets you reach your sessions from the Pocketmux iOS/Android app (paid) over an end-to-end encrypted, peer-to-peer connection
 - [powerline](https://github.com/powerline/powerline) Statusline plugin for vim, and provides statuslines and prompts for several other applications including tmux
+- [Redock](https://redock.dev/) Mobile SSH client for iOS and Android that creates, attaches to, and reconnects to tmux sessions on a remote host.
 - [tmux-powerline](https://github.com/erikw/tmux-powerline) A hackable statusbar for tmux consisting of dynamic & beautiful looking segments, inspired by vim-powerline, written purely in bash.
 - [sesh](https://github.com/joshmedeski/sesh) Smart session manager for the terminal
 - [smug](https://github.com/ivaaaan/smug) A session manager for tmux written in Go
