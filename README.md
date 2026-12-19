@@ -112,6 +112,7 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 - [tmux-llm](https://github.com/hynek-urban/tmux-llm) Get quick responses to your terminal contents from LLM assistants.
 - [tmux-scout](https://github.com/qeesung/tmux-scout) A tmux plugin for monitoring and navigating AI coding sessions.
 - [tmuxai](https://github.com/alvinunreal/tmuxai) AI-Powered, Non-Intrusive Terminal Assistant
+- [trio](https://github.com/Kolltiech/trio) Run Claude Code, Codex, Gemini CLI and Grok side by side in tmux panes; hand a task to whichever agent still has quota, watch it work in its pane, run the tests and open a pull request
 
 ## Themes
 
