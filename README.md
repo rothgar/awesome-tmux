@@ -83,6 +83,7 @@ List of helpful tmux links for various tutorials, plugins, and configuration set
 - [tmux-tpad](https://github.com/Subbeh/tmux-tpad) A popup window session manager.
 - [tmux-underkeys](https://github.com/maxonvim/tmux-underkeys) Jump to tmux sessions by pressing the underlined letter in their name.
 - [tmux-up](https://github.com/jamesottaway/tmux-up) Bootstrap new `tmux` sessions without complex tools, DSLs, or dependencies
+- [tmux-workspaces](https://github.com/vim4all/TMUX_workspaces) Session launcher with ready-made Neovim, terminal and AI CLI (Claude Code, Antigravity) layouts, plus a Pomodoro timer in the status bar
 - [tmuxake](https://github.com/nkh/tmuxake) A side-pane manager for tmux
 - [tmuxifier](https://github.com/jimeh/tmuxifier) Tmuxify your Tmux. Powerful session, window & pane management for Tmux.
 - [tmuxinator](https://github.com/tmuxinator/tmuxinator) Manage complex tmux sessions easily
