@@ -119,6 +119,7 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 - [catppuccin](https://github.com/catppuccin/tmux) Catppuccin `Latte`, `Frappe`, `Macchiato`, and `Mocha` themes for tmux.
 - [cole-tmux](https://github.com/thekylehuang/cole-tmux) Stationery-inspired minimal theme displayed in vintage earth tones
 - [dracula/tmux](https://github.com/dracula/tmux) 🧛🏻‍♂️ The official [dracula theme](https://draculatheme.com/) for tmux
+- [flynt-tmux](https://github.com/flynt-theme/flynt-tmux) - Warm tones with zero visual noise (dark and light variants).
 - [minimal-tmux-status](https://github.com/semi710/minimal-tmux-status): Minimal theme with only required information in status bar and prefix indicator. (changes only status bar)
 - [nord tmux](https://github.com/nordtheme/tmux) An arctic, north-bluish clean and elegant tmux color theme.
 - [rose-pine](https://github.com/rose-pine/tmux) - Soho vibes for tmux
