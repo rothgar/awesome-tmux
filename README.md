@@ -193,6 +193,7 @@ Tools and plugins for running, monitoring, and managing AI coding agents in tmux
 - [tmux-better-mouse-mode](https://github.com/NHDaly/tmux-better-mouse-mode) A tmux plugin to better manage and configure the mouse.
 - [dwm.tmux](https://github.com/saysjonathan/dwm.tmux) dwm-inspired tiling pane and window manager for Tmux.
 - [extrakto](https://github.com/laktak/extrakto) tmux clipboard copy and output completions
+- [flash.tmux](https://github.com/leo0o7/flash.tmux) Label-based jumps across tmux panes in copy-mode, inspired by flash.nvim and leap.nvim.
 - [kmux-status](https://github.com/tardunge/kmux-status) - Tmux plugin to render kubernetes context and other indicators on the status-line.
 - [muxile](https://github.com/bjesus/muxile) - View and control your tmux session from your mobile.
 - [nunchux](https://github.com/datamadsen/nunchux) A fuzzy launcher for apps, files, and build tasks with live status, keyboard shortcuts, and task runner integration.
